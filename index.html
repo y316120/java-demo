@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个人待办清单</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <p class="eyebrow">今日安排</p>
+      <h1>个人待办清单</h1>
+    </header>
+
+    <form class="todo-form" id="todo-form">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="输入一个待办事项"
+        autocomplete="off"
+        aria-label="待办事项"
+      >
+      <button type="submit">添加</button>
+    </form>
+
+    <section class="summary" aria-live="polite">
+      <span id="total-count">共 0 项</span>
+      <span id="done-count">已完成 0 项</span>
+    </section>
+
+    <ul class="todo-list" id="todo-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
